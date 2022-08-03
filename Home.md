@@ -5,15 +5,15 @@ Welcome to the electroporator wiki!
 
 This is designed for electroporation of cells.
 
-Basic function of each board
-1.  Arduino Due
-    generates main pulse sequence and constant voltage from two analog ports.
+# Basic function of each board
+1.  **Arduino Due**
+    - This generates main pulse sequence and constant voltage from two analog ports.
 
 1. Switch and LED board
-   start the program on Arduino Due and show when the pulse sequence starts.
- 
+    - This start the program on Arduino Due and show when the pulse sequence starts.
+
 1. OpAmp board
-   calculates subtraction between two analog outputs from Arduino pre-amplifies the pulse sequence in order to use APEX PA92 range at most.
+    - This calculates subtraction between two analog outputs from Arduino pre-amplifies the pulse sequence in order to use APEX PA92 range at most.
  
 1. Power OpAmp APEX PA92 on EK16 kit.
-   Amplifying the sequence for electroplating cuvette.
+    - Amplifying the sequence for electroplating cuvette.
